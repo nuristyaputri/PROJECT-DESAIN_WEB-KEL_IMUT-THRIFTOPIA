@@ -1,149 +1,466 @@
 <!doctype html>
 <html lang="id">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thriftopia | Fashion Thrift & Preloved</title>
+  <title>Thriftopia | Fashion Thrift &amp; Preloved</title>
+
+  <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS Eksternal (Warna Asli Thriftopia) -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header>
-  <nav class="navbar navbar-expand-lg navbar-light">
-    <div class="container">
-      <a class="navbar-brand" href="#beranda">thriftopia</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigasi" aria-controls="navigasi" aria-expanded="false" aria-label="Buka navigasi">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navigasi">
-        <ul class="navbar-nav ms-auto me-lg-4">
-          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
-          <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
-          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
-        </ul>
-        <a class="btn btn-dark rounded-pill" href="#produk">Lihat Produk</a>
+
+  <!-- ==========================================
+       A. NAVBAR (Skema Warna Asli)
+       ========================================== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Brand -->
+        <a class="navbar-brand" href="#home">
+          thriftopia<span>.</span>
+        </a>
+
+        <!-- Hamburger Menu Mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigasi"
+          aria-controls="navigasi" aria-expanded="false" aria-label="Buka navigasi">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Navigasi -->
+        <div class="collapse navbar-collapse" id="navigasi">
+          <ul class="navbar-nav ms-auto me-lg-4">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#shop">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <!-- Tombol Aksi Navbar Asli -->
+          <a class="btn btn-primary-custom" href="#shop">Lihat Produk</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         B. HERO SECTION (Gradien Asli)
+         ========================================== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <!-- Kolom Teks -->
+          <div class="col-lg-6">
+            <p class="eyebrow">FASHION THRIFT &amp; PRELOVED</p>
+            <h1>Temukan gaya unikmu di <span>Thriftopia.</span></h1>
+            <p class="hero-text">
+              Katalog fashion thrift dan preloved pilihan untuk Gen Z. Tampil percaya diri dengan gaya menarik dan harga
+              bersahabat.
+            </p>
+            <div class="d-flex gap-3">
+              <a class="btn btn-primary-custom" href="#shop">Shop Now</a>
+              <a class="btn btn-outline-dark" href="#categories">Koleksi</a>
+            </div>
+          </div>
+          <!-- Kolom Gambar -->
+          <div class="col-lg-6 text-center">
+            <img class="hero-image img-fluid" src="assets/images/hero.jpg" alt="Model fashion gen z">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         C. CATEGORIES SECTION (4 Kategori)
+         ========================================== -->
+    <section class="categories-section section-space" id="categories">
+      <div class="container">
+        <div class="section-title text-center">
+          <p class="eyebrow">PILIHAN KATEGORI</p>
+          <h2>Kategori Pakaian</h2>
+          <p>Pilih kategori yang kamu cari untuk mempermudah menemukan gaya favoritmu.</p>
+        </div>
+
+        <div class="row g-3 g-md-4">
+          <!-- 1. Tops -->
+          <div class="col-6 col-md-3">
+            <div class="category-card" data-kategori="Tops" role="button" tabindex="0">
+              <img src="assets/images/kategori/tops.jpg" alt="Kategori Tops" class="category-img">
+              <h3>Tops</h3>
+              <p class="small text-muted mb-0">Crop top, baby tee &amp; blouse</p>
+            </div>
+          </div>
+          <!-- 2. Bottoms -->
+          <div class="col-6 col-md-3">
+            <div class="category-card" data-kategori="Bottoms" role="button" tabindex="0">
+              <img src="assets/images/kategori/bottoms.jpg" alt="Kategori Bottoms" class="category-img">
+              <h3>Bottoms</h3>
+              <p class="small text-muted mb-0">Rok satin, denim &amp; cargo</p>
+            </div>
+          </div>
+          <!-- 3. Outerwear -->
+          <div class="col-6 col-md-3">
+            <div class="category-card" data-kategori="Outerwear" role="button" tabindex="0">
+              <img src="assets/images/kategori/outerwear.jpg" alt="Kategori Outerwear" class="category-img">
+              <h3>Outerwear</h3>
+              <p class="small text-muted mb-0">Zip hoodie &amp; cardigan rajut</p>
+            </div>
+          </div>
+          <!-- 4. Accessories -->
+          <div class="col-6 col-md-3">
+            <div class="category-card" data-kategori="Accessories" role="button" tabindex="0">
+              <img src="assets/images/kategori/accessories.jpg" alt="Kategori Accessories" class="category-img">
+              <h3>Accessories</h3>
+              <p class="small text-muted mb-0">Tas bahu &amp; heels vintage</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         D. PRODUCT CATALOG SECTION (8 Produk)
+         ========================================== -->
+    <section class="products section-space" id="shop">
+      <div class="container">
+        <div class="section-title text-center">
+          <p class="eyebrow">KOLEKSI THRIFTOPIA</p>
+          <h2>Produk Pilihan</h2>
+          <p>Pilihan fashion thrift dan preloved untuk melengkapi penampilanmu.</p>
+        </div>
+
+        <!-- Toolbar Pencarian & Filter Kategori -->
+        <div class="catalog-toolbar">
+          <div class="row g-3 align-items-center">
+            <!-- Input Pencarian -->
+            <div class="col-md-5">
+              <input type="text" id="inputCari" class="form-control"
+                placeholder="Cari nama pakaian (contoh: Crop Top, Hoodie)...">
+            </div>
+            <!-- Tombol Filter Kategori -->
+            <div class="col-md-7 text-md-end">
+              <div class="filter-btn-group justify-content-md-end">
+                <button type="button" class="btn btn-filter active" data-kategori="Semua">Semua</button>
+                <button type="button" class="btn btn-filter" data-kategori="Tops">Tops</button>
+                <button type="button" class="btn btn-filter" data-kategori="Bottoms">Bottoms</button>
+                <button type="button" class="btn btn-filter" data-kategori="Outerwear">Outerwear</button>
+                <button type="button" class="btn btn-filter" data-kategori="Accessories">Accessories</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid Produk -->
+        <div class="row g-3 g-md-4" id="katalogProduk">
+          <!-- Card Produk dirender oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         G. WHY CHOOSE THRIFTOPIA (3 Keunggulan)
+         ========================================== -->
+    <section class="why-section section-space" id="why-us">
+      <div class="container">
+        <div class="section-title text-center">
+          <p class="eyebrow">KEUNGGULAN</p>
+          <h2>Mengapa Memilih Thriftopia?</h2>
+          <p>Alasan memilih busana thrift sebagai bagian dari gaya hidup berbusanamu.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1. Harga Terjangkau -->
+          <div class="col-md-4">
+            <div class="feature-card">
+              <div class="feature-icon feature-icon-pink">🏷️</div>
+              <h3>Harga Terjangkau</h3>
+              <p>Mendapatkan pakaian bermerek dan berkualitas dengan harga yang ramah di kantong pelajar serta
+                mahasiswa.</p>
+            </div>
+          </div>
+          <!-- 2. Produk Unik -->
+          <div class="col-md-4">
+            <div class="feature-card">
+              <div class="feature-icon feature-icon-purple">✨</div>
+              <h3>Produk Unik</h3>
+              <p>Setiap busana thrift memiliki karakter vintage dan one-of-a-kind sehingga gayamu tidak pasaran.</p>
+            </div>
+          </div>
+          <!-- 3. Sustainable Fashion -->
+          <div class="col-md-4">
+            <div class="feature-card">
+              <div class="feature-icon feature-icon-blue">🌱</div>
+              <h3>Sustainable Fashion</h3>
+              <p>Mendukung gerakan ramah lingkungan dengan memperpanjang masa pakai pakaian dan mengurangi limbah
+                tekstil.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         H. HOW TO SHOP (3 Langkah Mudah)
+         ========================================== -->
+    <section class="steps-section section-space" id="how-to-shop">
+      <div class="container">
+        <div class="section-title text-center">
+          <p class="eyebrow">PANDUAN BELANJA</p>
+          <h2>Tata Cara Berbelanja</h2>
+          <p>Tiga langkah mudah untuk mendapatkan pakaian impianmu di katalog Thriftopia.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Langkah 1 -->
+          <div class="col-md-4">
+            <div class="step-card">
+              <div class="step-badge">1</div>
+              <h3>Pilih Produk</h3>
+              <p>Jelajahi katalog dan gunakan fitur pencarian atau filter kategori untuk mencari item pakaian favoritmu.
+              </p>
+            </div>
+          </div>
+          <!-- Langkah 2 -->
+          <div class="col-md-4">
+            <div class="step-card">
+              <div class="step-badge">2</div>
+              <h3>Lihat Detail Produk</h3>
+              <p>Klik tombol <strong>Lihat Detail</strong> pada produk untuk melihat ukuran tepat, kondisi, dan
+                deskripsi pakaian.</p>
+            </div>
+          </div>
+          <!-- Langkah 3 -->
+          <div class="col-md-4">
+            <div class="step-card">
+              <div class="step-badge">3</div>
+              <h3>Hubungi Penjual</h3>
+              <p>Hubungi admin melalui form kontak yang tersedia untuk konfirmasi ketersediaan barang dan pemesanan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catatan Katalog -->
+        <div class="catalog-notice">
+          <strong>Perhatian:</strong> Website Thriftopia berfungsi sebagai katalog dan media informasi produk. Kami
+          tidak menggunakan sistem pembayaran online perbankan.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         F. ABOUT US SECTION
+         ========================================== -->
+    <section class="about-section section-space" id="about">
+      <div class="container">
+        <div class="about-card">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <p class="eyebrow">TENTANG KAMI</p>
+              <h2 class="mb-3">Kenalan dengan Thriftopia</h2>
+              <p>
+                <strong>Thriftopia</strong> adalah website katalog fashion thrift dan preloved yang dirancang khusus
+                untuk generasi muda (Gen Z). Kami menghadirkan beragam pakaian pilihan yang tetap modis, aesthetic, dan
+                berkualitas prima.
+              </p>
+              <p>
+                <strong>Tujuan Kami:</strong> Kami ingin mengajak teman-teman untuk tampil percaya diri tanpa harus
+                mengeluarkan biaya besar, sekaligus ikut menjaga kelestarian lingkungan melalui konsep <em>sustainable
+                  fashion</em> (fashion berkelanjutan).
+              </p>
+              <p class="mb-0">
+                <strong>Keunggulan Thrift:</strong> Membeli pakaian thrift membantu mengurangi jejak limbah tekstil dan
+                memberikan kehidupan kedua bagi busana yang masih sangat layak pakai.
+              </p>
+            </div>
+            <div class="col-lg-4 text-center">
+              <img src="assets/images/logo.png" alt="Thriftopia Brand"
+                class="img-fluid rounded-circle p-2 bg-white shadow-sm" style="max-width: 180px;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         I. CONTACT SECTION (Warna & Form Asli)
+         ========================================== -->
+    <section class="contact section-space" id="contact">
+      <div class="container">
+        <div class="section-title text-center">
+          <p class="eyebrow">HUBUNGI KAMI</p>
+          <h2>Form Kontak</h2>
+          <p>Isi form berikut jika ingin bertanya mengenai produk Thriftopia.</p>
+        </div>
+
+        <div class="form-wrap mx-auto">
+          <!-- Area Notifikasi Alert Asli -->
+          <div id="alertNotifikasi">
+            <div class="alert custom-alert" role="alert">
+              Silakan isi data dengan benar. Kolom bertanda * wajib diisi.
+            </div>
+          </div>
+
+          <!-- Form HTML5 -->
+          <form id="formKontak" class="needs-validation" novalidate>
+            <!-- 1. Input Nama -->
+            <div class="mb-3">
+              <label for="nama" class="form-label">Nama *</label>
+              <input type="text" class="form-control" id="nama" name="nama" placeholder="Masukkan nama" required>
+              <div class="invalid-feedback">Nama lengkap wajib diisi.</div>
+            </div>
+
+            <!-- 2. Input Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Email *</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required>
+              <div class="invalid-feedback">Alamat email wajib diisi dengan format yang benar.</div>
+            </div>
+
+            <!-- 3. Select Kategori Pesan -->
+            <div class="mb-3">
+              <label for="kategoriPesan" class="form-label">Kategori produk *</label>
+              <select class="form-select" id="kategoriPesan" name="kategoriPesan" required>
+                <option value="" selected disabled>Pilih kategori</option>
+                <option value="Atasan">Atasan / Tops</option>
+                <option value="Bawahan">Bawahan / Skirt / Denim</option>
+                <option value="Outerwear">Outerwear / Hoodie</option>
+                <option value="Aksesoris">Aksesoris / Heels / Bag</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+              <div class="invalid-feedback">Pilih salah satu kategori produk.</div>
+            </div>
+
+            <!-- 4. Radio Button Keperluan -->
+            <div class="mb-3">
+              <span class="form-label d-block">Keperluan *</span>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="keperluan" id="tanya" value="Tanya produk" required>
+                <label class="form-check-label" for="tanya">Tanya produk</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="keperluan" id="reservasi" value="Reservasi">
+                <label class="form-check-label" for="reservasi">Reservasi barang</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="keperluan" id="lainnya" value="Lainnya">
+                <label class="form-check-label" for="lainnya">Lainnya</label>
+              </div>
+              <div class="invalid-feedback">Pilih salah satu opsi keperluan.</div>
+            </div>
+
+            <!-- 5. Textarea Pesan -->
+            <div class="mb-3">
+              <label for="pesan" class="form-label">Pesan *</label>
+              <textarea class="form-control" id="pesan" name="pesan" rows="4" placeholder="Tulis pesan..."
+                required></textarea>
+              <div class="invalid-feedback">Isi pesan tidak boleh kosong.</div>
+            </div>
+
+            <!-- 6. Checkbox Konfirmasi -->
+            <div class="mb-4">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="persetujuan" required>
+                <label class="form-check-label small" for="persetujuan">
+                  Saya menyatakan bahwa data yang saya masukkan sudah sesuai. *
+                </label>
+                <div class="invalid-feedback">Anda harus menyetujui konfirmasi ini sebelum mengirim.</div>
+              </div>
+            </div>
+
+            <!-- Tombol Submit Asli -->
+            <button type="submit" class="btn btn-primary-custom w-100 py-2">Kirim</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       J. FOOTER (Warna & Komponen Asli)
+       ========================================== -->
+  <footer class="footer">
+    <div class="container text-center">
+      <a class="navbar-brand text-white" href="#home">thriftopia<span>.</span></a>
+      <p>Website Katalog Fashion Thrift dan Preloved Gen Z.</p>
+
+      <ul class="footer-nav justify-content-center my-3">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-bottom">&copy; 2026 <strong>Thriftopia</strong>. Project UAS Praktikum Desain Web — Kelompok
+        Imut.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       E. MODAL DETAIL PRODUK (Bootstrap Modal Asli)
+       ========================================== -->
+  <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="modalNama" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="modalNama">Detail Produk</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">
+          <div class="text-center mb-3">
+            <img src="" id="modalFoto" alt="Foto Produk" class="modal-product-img">
+          </div>
+          <p class="price fs-4 mb-2" id="modalHarga">Rp 0</p>
+
+          <ul class="modal-spec-list">
+            <li>
+              <span>Kategori:</span>
+              <span id="modalKategori">-</span>
+            </li>
+            <li>
+              <span>Ukuran:</span>
+              <span id="modalUkuran">-</span>
+            </li>
+            <li>
+              <span>Kondisi Barang:</span>
+              <span id="modalKondisi">-</span>
+            </li>
+          </ul>
+
+          <div class="mt-3">
+            <h4 class="fs-6 fw-bold mb-1" style="color: var(--ink);">Deskripsi:</h4>
+            <p id="modalDeskripsi" class="small mb-0" style="color: var(--text-muted);">-</p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#contact" class="btn btn-primary-custom" data-bs-dismiss="modal">Tanya via Kontak</a>
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Tutup</button>
+        </div>
       </div>
     </div>
-  </nav>
-</header>
-
-<main>
-  <section class="hero" id="beranda">
-    <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-6">
-          <p class="eyebrow">FASHION THRIFT & PRELOVED</p>
-          <h1>Temukan gaya unikmu di <span>Thriftopia.</span></h1>
-          <p class="hero-text">Katalog fashion thrift dan preloved pilihan untuk Gen Z. Tampil percaya diri dengan gaya menarik dan harga bersahabat.</p>
-          <a class="btn btn-primary-custom" href="#produk">Jelajahi Produk</a>
-        </div>
-        <div class="col-lg-6">
-          <img class="hero-image" src="https://image.popbela.com/post/20240806/5e8ed94fad697271f25d568d62158c70.png" alt="Model fashion gen z">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="products section-space" id="produk">
-    <div class="container">
-      <div class="section-title text-center">
-        <p class="eyebrow">KOLEKSI THRIFTOPIA</p>
-        <h2>Produk Pilihan</h2>
-        <p>Pilihan fashion thrift dan preloved untuk melengkapi penampilanmu.</p>
-      </div>
-      <div class="row g-4">
-        <div class="col-6 col-lg-4">
-          <div class="card product-card h-100">
-            <img src="https://www.sanrense.com/cdn/shop/files/8f342b0e7ca8e136b4b5ab3d0040f1bf.jpg?v=1714394154" class="card-img-top" alt="Beaded Heels">
-            <div class="card-body"><h3 class="card-title">Beaded Heels with Bow</h3><p class="price">Rp125.000</p><button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#detailModal">Lihat Detail</button></div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-4">
-          <div class="card product-card h-100">
-            <img src="https://i.pinimg.com/736x/17/c4/55/17c45500a5be064d4fa5ba85a90095c2.jpg" class="card-img-top" alt="Summer Beige Top">
-            <div class="card-body"><h3 class="card-title">Summer Beige Top</h3><p class="price">Rp65.000</p><button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#detailModal">Lihat Detail</button></div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-4">
-          <div class="card product-card h-100">
-            <img src="https://i.pinimg.com/736x/78/ee/32/78ee326ee76f8b407a747376789b5271.jpg" class="card-img-top" alt="Ruffle Trim Satin Skirt">
-            <div class="card-body"><h3 class="card-title">Ruffle Trim Satin Skirt</h3><p class="price">Rp110.000</p><button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#detailModal">Lihat Detail</button></div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-4">
-          <div class="card product-card h-100">
-            <img src="https://fluencedshop.com/cdn/shop/files/IMG_0485.jpg?v=1762198821&width=1946" class="card-img-top" alt="Double Zip Up Hoodie">
-            <div class="card-body"><h3 class="card-title">Double Zip Up Hoodie</h3><p class="price">Rp145.000</p><button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#detailModal">Lihat Detail</button></div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-4">
-          <div class="card product-card h-100">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.MADyRsup-abWoPbJnd0nRQHaHa?r=0&w=640&h=640&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Tas kecil wanita">
-            <div class="card-body"><h3 class="card-title">Mini Shoulder Bag</h3><p class="price">Rp85.000</p><button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#detailModal">Lihat Detail</button></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact section-space" id="kontak">
-    <div class="container">
-      <div class="section-title text-center">
-        <p class="eyebrow">HUBUNGI KAMI</p>
-        <h2>Form Kontak</h2>
-        <p>Isi form berikut jika ingin bertanya mengenai produk Thriftopia.</p>
-      </div>
-      <div class="form-wrap mx-auto">
-        <div class="alert custom-alert" role="alert">Silakan isi data dengan benar. Kolom bertanda * wajib diisi.</div>
-        <form>
-          <div class="mb-3">
-            <label for="nama" class="form-label">Nama *</label>
-            <input type="text" class="form-control" id="nama" name="nama" placeholder="Masukkan nama" required>
-          </div>
-          <div class="mb-3">
-            <label for="email" class="form-label">Email *</label>
-            <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required>
-          </div>
-          <div class="mb-3">
-            <label for="kategori" class="form-label">Kategori produk *</label>
-            <select class="form-select" id="kategori" name="kategori" required>
-              <option value="" selected disabled>Pilih kategori</option>
-              <option>Heels</option><option>Atasan</option><option>Skirt</option><option>Aksesoris</option>
-            </select>
-          </div>
-          <div class="mb-3">
-            <span class="form-label d-block">Keperluan *</span>
-            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="keperluan" id="tanya" value="Tanya produk" required><label class="form-check-label" for="tanya">Tanya produk</label></div>
-            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="keperluan" id="lainnya" value="Lainnya"><label class="form-check-label" for="lainnya">Lainnya</label></div>
-          </div>
-          <div class="mb-3">
-            <label for="pesan" class="form-label">Pesan *</label>
-            <textarea class="form-control" id="pesan" name="pesan" rows="4" placeholder="Tulis pesan..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary-custom">Kirim</button>
-        </form>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="container text-center">
-    <a class="navbar-brand" href="#beranda">thriftopia</a>
-    <p>Website Katalog Fashion Thrift dan Preloved Gen Z.</p>
   </div>
-</footer>
 
-<div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailModalTitle" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header"><h2 class="modal-title fs-5" id="detailModalTitle">Detail Produk</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
-      <div class="modal-body" id="detailModalDescription">Silakan hubungi kami melalui form kontak untuk informasi produk.</div>
-      <div class="modal-footer"><button type="button" class="btn btn-dark" data-bs-dismiss="modal">Tutup</button></div>
-    </div>
-  </div>
-</div>
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JavaScript Eksternal -->
+  <script src="script.js"></script>
 </body>
+
 </html>
