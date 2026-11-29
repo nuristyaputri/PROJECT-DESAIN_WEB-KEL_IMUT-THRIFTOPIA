@@ -1,8 +1,664 @@
+/* ==========================================================================
+   THRIFTOPIA - FASHION THRIFT & PRELOVED FOR GEN Z
+   Warna Asli / Skema Warna Original Thriftopia
+   ========================================================================== */
+
+/* Font Utama */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--ink:#29263b;--pink:#ffd5df;--yellow:#ffe58b;--blue:#cce4ff;--purple:#e6dcff;--cream:#fffaf2;--coral:#f08082}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{font-family:'DM Sans',sans-serif;color:var(--ink);background:#fffdfa}
-.navbar{background:#fffdfa;padding:16px 0}.navbar-brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.7rem;letter-spacing:-.07em;color:var(--ink)}.navbar-brand span{color:var(--coral)}.nav-link{font-weight:600;color:var(--ink);margin:0 8px}
-.hero{padding:75px 0;background:linear-gradient(115deg,#fff4f0,var(--cream) 52%,#eef5ff)}.eyebrow{font-size:.72rem;letter-spacing:.15em;font-weight:800;color:#927f9e}.hero h1{font-family:'Space Grotesk';font-size:clamp(2.7rem,5vw,4.8rem);line-height:1.05;font-weight:700;letter-spacing:-.06em;margin:16px 0}.hero h1 span{color:var(--coral)}.hero-text{max-width:490px;color:#777487;line-height:1.8;margin-bottom:25px}.hero-image{width:100%;height:420px;object-fit:cover;border-radius:48% 48% 18px 18px;box-shadow:15px 15px 0 var(--blue)}.btn-primary-custom{background:var(--ink);border:1px solid var(--ink);color:white;border-radius:30px;padding:12px 22px;font-weight:700}.btn-primary-custom:hover{background:var(--coral);border-color:var(--coral);color:white}
-.section-space{padding:80px 0}.section-title{margin-bottom:38px}.section-title h2{font-family:'Space Grotesk';font-size:2.6rem;font-weight:700;letter-spacing:-.05em;margin:8px 0}.section-title>p:last-child{color:#777487}.products{background:#fffdfa}.product-card{border:1px solid #eee8e2;border-radius:16px;overflow:hidden;transition:.2s}.product-card:hover{transform:translateY(-5px);box-shadow:0 12px 28px #29263b16}.product-card img{height:280px;object-fit:cover}.product-card .card-body{padding:18px}.product-card .card-title{font-family:'Space Grotesk';font-size:1.12rem;font-weight:600}.price{font-weight:800;color:#e8757c}.btn-outline-dark{border-radius:25px;font-size:.82rem;padding:8px 15px}.contact{background:linear-gradient(120deg,#f5f0ff,#fff5f1)}.form-wrap{max-width:650px;background:#fff;padding:28px;border-radius:18px;box-shadow:0 12px 30px #29263b10}.custom-alert{background:#eff5ff;border:0;color:#536b88;border-radius:10px;font-size:.86rem}.form-label{font-weight:700;font-size:.88rem}.form-control,.form-select{border-radius:10px;padding:11px;border-color:#e9e3df}.form-control:focus,.form-select:focus{border-color:#c6b5ed;box-shadow:0 0 0 .2rem #e6dcff}.footer{padding:35px 0;background:var(--ink);color:#fff}.footer .navbar-brand{color:#fff}.footer p{font-size:.82rem;color:#d0ceda;margin:10px 0 0}.modal-content{border:0;border-radius:16px;padding:8px}
-@media(max-width:767.98px){.hero{padding:48px 0}.hero-image{height:340px;margin-top:12px}.section-space{padding:60px 0}.product-card img{height:220px}.section-title h2{font-size:2.2rem}}
-@media(max-width:420px){.product-card img{height:175px}.product-card .card-body{padding:12px}.product-card .card-title{font-size:.95rem}.btn-outline-dark{font-size:.72rem;padding:7px 11px}}
+
+/* --- Variabel Warna Asli Thriftopia --- */
+:root {
+  --ink: #29263b;
+  --pink: #ffd5df;
+  --yellow: #ffe58b;
+  --blue: #cce4ff;
+  --purple: #e6dcff;
+  --cream: #fffaf2;
+  --coral: #f08082;
+  --price: #e8757c;
+  --text-muted: #777487;
+  --border: #eee8e2;
+  --border-input: #e9e3df;
+  --purple-focus: #c6b5ed;
+  --alert-bg: #eff5ff;
+  --alert-text: #536b88;
+  --footer-text: #d0ceda;
+}
+
+/* --- Pengaturan Dasar / Reset --- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: #fffdfa;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-font {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+/* Jarak Antar Section */
+.section-space {
+  padding: 80px 0;
+}
+
+.section-title, .section-header {
+  margin-bottom: 38px;
+}
+
+.section-title h2, .section-header h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  margin: 8px 0;
+  color: var(--ink);
+}
+
+.section-title > p, .section-header > p {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Eyebrow / Tag Kategori */
+.eyebrow, .section-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  font-weight: 800;
+  color: #927f9e;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+/* --- Tombol Asli Thriftopia --- */
+.btn-primary-custom {
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 12px 22px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: #ffffff;
+}
+
+.btn-secondary-custom {
+  background: transparent;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  border-radius: 30px;
+  padding: 12px 22px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary-custom:hover {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.btn-outline-dark, .btn-detail {
+  border-radius: 25px;
+  font-size: 0.82rem;
+  padding: 8px 15px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  background: transparent;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-dark:hover, .btn-detail:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+/* --- A. Navbar --- */
+.navbar, .site-navbar {
+  background: #fffdfa;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  letter-spacing: -0.07em;
+  color: var(--ink);
+}
+
+.navbar-brand span {
+  color: var(--coral);
+}
+
+.nav-link {
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 8px;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--coral) !important;
+}
+
+/* --- B. Hero Section --- */
+.hero, .hero-section {
+  padding: 75px 0;
+  background: linear-gradient(115deg, #fff4f0, var(--cream) 52%, #eef5ff);
+}
+
+.hero h1, .hero-section h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.7rem, 5vw, 4.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  margin: 16px 0;
+  color: var(--ink);
+}
+
+.hero h1 span, .hero-section h1 span {
+  color: var(--coral);
+}
+
+.hero-text, .hero-desc {
+  max-width: 490px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.hero-image, .hero-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 48% 48% 18px 18px;
+  box-shadow: 15px 15px 0 var(--blue);
+}
+
+/* --- C. Categories Section --- */
+.categories-section {
+  background: #fffdfa;
+}
+
+.category-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  height: 100%;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #29263b16;
+}
+
+.category-img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.category-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+/* --- D. Product Catalog Section --- */
+.products, .catalog-section {
+  background: #fffdfa;
+}
+
+/* Toolbar Filter & Cari */
+.catalog-toolbar {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 35px;
+  box-shadow: 0 12px 30px #29263b10;
+}
+
+.filter-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-filter {
+  border-radius: 25px;
+  padding: 6px 16px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: #fffdfa;
+  color: var(--ink);
+  transition: all 0.2s ease;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+/* Product Card */
+.product-card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #29263b16;
+}
+
+.product-card-img-wrapper {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: #fffdfa;
+}
+
+.product-card-img-wrapper img, .product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-badge-category {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.product-card .card-body {
+  padding: 18px;
+}
+
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.badge-condition {
+  background: var(--alert-bg);
+  color: var(--alert-text);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.product-card .card-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+  min-height: 44px;
+}
+
+/* Harga Asli Thriftopia */
+.price, .product-price {
+  font-weight: 800;
+  color: var(--price); /* #e8757c */
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+
+.empty-product-box {
+  background: #ffffff;
+  border: 2px dashed var(--border);
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* --- E. About Us Section --- */
+.about-section {
+  background: #fffdfa;
+}
+
+.about-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 12px 30px #29263b10;
+}
+
+.about-card p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* --- F. Why Choose Thriftopia Section --- */
+.why-section {
+  background: #fffdfa;
+}
+
+.feature-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 20px;
+  height: 100%;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #29263b16;
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.feature-icon-pink { background: var(--pink); color: var(--ink); }
+.feature-icon-purple { background: var(--purple); color: var(--ink); }
+.feature-icon-blue { background: var(--blue); color: var(--ink); }
+
+.feature-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.feature-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+/* --- G. How To Shop Section --- */
+.steps-section {
+  background: #fffdfa;
+}
+
+.step-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  height: 100%;
+  transition: all 0.2s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #29263b16;
+}
+
+.step-badge {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  text-align: center;
+  line-height: 34px;
+  font-weight: 700;
+  font-family: 'Space Grotesk', sans-serif;
+  margin-bottom: 12px;
+}
+
+.step-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.step-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.catalog-notice {
+  background: var(--alert-bg);
+  border: 0;
+  color: var(--alert-text);
+  border-radius: 10px;
+  font-size: 0.86rem;
+  padding: 14px 18px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* --- H. Contact Section & Form Asli --- */
+.contact, .contact-section {
+  background: linear-gradient(120deg, #f5f0ff, #fff5f1);
+}
+
+.form-wrap, .contact-card {
+  max-width: 650px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px #29263b10;
+  border: 1px solid var(--border);
+}
+
+.custom-alert {
+  background: var(--alert-bg);
+  border: 0;
+  color: var(--alert-text);
+  border-radius: 10px;
+  font-size: 0.86rem;
+}
+
+.form-label {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+  padding: 11px;
+  border: 1px solid var(--border-input);
+  color: var(--ink);
+  background-color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--purple-focus);
+  box-shadow: 0 0 0 0.2rem var(--purple);
+}
+
+.form-check-input:checked {
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
+
+.form-check-label {
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+/* --- I. Footer Asli --- */
+.footer, .site-footer {
+  padding: 35px 0;
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.footer .navbar-brand, .site-footer .navbar-brand {
+  color: #ffffff;
+}
+
+.footer p, .site-footer p, .footer-nav a, .footer-bottom {
+  font-size: 0.82rem;
+  color: var(--footer-text);
+  margin: 10px 0 0;
+}
+
+.footer-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-nav a:hover {
+  color: var(--coral);
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* --- J. Modal Asli --- */
+.modal-content {
+  border: 0;
+  border-radius: 16px;
+  padding: 8px;
+  background: #ffffff;
+}
+
+.modal-header, .modal-footer {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+}
+
+.modal-product-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.modal-spec-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+}
+
+.modal-spec-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.92rem;
+}
+
+.modal-spec-list span:first-child {
+  color: var(--text-muted);
+}
+
+.modal-spec-list span:last-child {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* --- Media Queries Asli --- */
+@media(max-width: 767.98px) {
+  .hero, .hero-section {
+    padding: 48px 0;
+  }
+  .hero-image, .hero-img {
+    height: 340px;
+    margin-top: 12px;
+  }
+  .section-space {
+    padding: 60px 0;
+  }
+  .product-card-img-wrapper {
+    height: 200px;
+  }
+  .section-title h2, .section-header h2 {
+    font-size: 2.2rem;
+  }
+  .form-wrap, .contact-card {
+    padding: 20px;
+  }
+}
+
+@media(max-width: 420px) {
+  .product-card-img-wrapper {
+    height: 175px;
+  }
+  .product-card .card-body {
+    padding: 12px;
+  }
+  .product-card .card-title {
+    font-size: 0.95rem;
+  }
+  .btn-outline-dark, .btn-detail {
+    font-size: 0.72rem;
+    padding: 7px 11px;
+  }
+}
