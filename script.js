@@ -87,6 +87,46 @@ const produkList = [
     kondisi: "Excellent (9.0/10)",
     foto: "assets/images/produk8.jpg",
     deskripsi: "Cardigan rajut motif papan catur kuning pastel & krem. Kancing tortoiseshell estetik, bahan rajut tebal dan nyaman dipakai."
+  },
+  {
+    id: 9,
+    nama: "Vintage Pearl Heart Pendant Necklace",
+    kategori: "Accessories",
+    harga: "Rp 45.000",
+    ukuran: "Panjang 42 cm (Adjustable)",
+    kondisi: "Like New (9.5/10)",
+    foto: "assets/images/produk9.jpg",
+    deskripsi: "Kalung mutiara air tawar imitasi vintage dengan liontin hati perak antik. Rantai extender anti-karat, memberikan sentuhan coquette aesthetic yang manis."
+  },
+  {
+    id: 10,
+    nama: "Retro Y2K Tortoiseshell Sunglasses",
+    kategori: "Accessories",
+    harga: "Rp 55.000",
+    ukuran: "Frame Width 14 cm",
+    kondisi: "Excellent (9.0/10)",
+    foto: "assets/images/produk10.jpg",
+    deskripsi: "Kacamata hitam vintage model oval dengan frame motif tortoiseshell khas era 90-an/Y2K. Lensa berpelindung UV400, engsel kokoh, dan tanpa goresan."
+  },
+  {
+    id: 11,
+    nama: "Vintage Cream Corduroy Wide-Leg Trousers",
+    kategori: "Bottoms",
+    harga: "Rp 115.000",
+    ukuran: "Size M (LP 74 cm, P 100 cm)",
+    kondisi: "Like New (9.5/10)",
+    foto: "assets/images/produk11.jpg",
+    deskripsi: "Celana panjang corduroy potongan wide-leg warna krem hangat dengan kancing tortoiseshell. Bahan tebal, lembut, dan nyaman untuk tampilan casual vintage."
+  },
+  {
+    id: 12,
+    nama: "Pastel Lavender Lace Cami Top",
+    kategori: "Tops",
+    harga: "Rp 58.000",
+    ukuran: "Size S - M (LD 84-90 cm, P 46 cm)",
+    kondisi: "Like New (9.5/10)",
+    foto: "assets/images/produk12.jpg",
+    deskripsi: "Atasan camisole tank top rajut ribbed warna soft lavender dengan aksen renda floral di bagian kerah V-neck. Desain manis dan feminin gaya coquette Y2K."
   }
 ];
 
