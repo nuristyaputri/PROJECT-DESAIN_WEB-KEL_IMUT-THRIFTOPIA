@@ -544,19 +544,24 @@ a {
 
 /* --- I. Footer Asli --- */
 .footer, .site-footer {
-  padding: 35px 0;
+  padding: 16px 0 12px;
   background: var(--ink);
   color: #ffffff;
 }
 
 .footer .navbar-brand, .site-footer .navbar-brand {
   color: #ffffff;
+  display: inline-block;
+  padding: 0;
+  margin: 0;
+  line-height: 1.1;
 }
 
 .footer p, .site-footer p, .footer-nav a, .footer-bottom {
   font-size: 0.82rem;
   color: var(--footer-text);
-  margin: 10px 0 0;
+  margin: 0;
+  line-height: 1.3;
 }
 
 .footer-nav {
@@ -565,7 +570,7 @@ a {
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 8px;
 }
 
 .footer-nav a:hover {
@@ -573,9 +578,14 @@ a {
 }
 
 .footer-bottom {
-  margin-top: 25px;
-  padding-top: 15px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-bottom p {
+  margin: 0;
 }
 
 /* --- J. Modal Asli --- */

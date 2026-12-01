@@ -185,6 +185,27 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // Inisialisasi tombol "Tanya via Kontak" di modal detail produk
+  const btnTanyaKontak = document.getElementById("btnTanyaKontak");
+  const detailModalEl = document.getElementById("detailModal");
+  if (btnTanyaKontak && detailModalEl) {
+    btnTanyaKontak.addEventListener("click", function (event) {
+      event.preventDefault();
+      const modalBootstrap = bootstrap.Modal.getOrCreateInstance(detailModalEl);
+      detailModalEl.addEventListener("hidden.bs.modal", function () {
+        const contactSection = document.getElementById("contact");
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: "smooth" });
+        }
+        const inputNama = document.getElementById("nama");
+        if (inputNama) {
+          inputNama.focus({ preventScroll: true });
+        }
+      }, { once: true });
+      modalBootstrap.hide();
+    });
+  }
+
   // Inisialisasi formulir kontak
   const formKontak = document.getElementById("formKontak");
   const alertNotifikasi = document.getElementById("alertNotifikasi");
@@ -205,8 +226,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (alertNotifikasi) {
         alertNotifikasi.innerHTML = `
           <div class="alert custom-alert alert-dismissible fade show mb-3" role="alert">
-            <strong>Terima kasih, ${nama}!</strong> Pesan Anda (${email}) telah berhasil dikirimkan.
-            <div class="small mt-1 text-muted">Catatan: Ini adalah formulir simulasi front-end untuk tugas praktikum desain web.</div>
+            <strong>Terima kasih, ${nama}!</strong> Pesan Anda telah berhasil dikirimkan.
             <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
           </div>
         `;
