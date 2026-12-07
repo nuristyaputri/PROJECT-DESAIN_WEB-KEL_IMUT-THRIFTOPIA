@@ -10,123 +10,123 @@
 const produkList = [
   {
     id: 1,
-    nama: "Beaded Ribbon Ballet Heels",
-    kategori: "Accessories",
+    nama: "Sepatu Hak Balet Pita Manik",
+    kategori: "Aksesoris",
     harga: "Rp 125.000",
-    ukuran: "Size 38 (Insole 24 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran 38 (Sol Dalam 24 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk1.jpg",
-    deskripsi: "Sepatu heels vintage aksen pita satin dan manik-manik mutiara. Sol empuk, bersih, wangi, baru 1x dipakai photoshoot."
+    deskripsi: "Sepatu hak vintage aksen pita satin dan manik-manik mutiara. Sol empuk, bersih, wangi, baru 1x dipakai pemotretan."
   },
   {
     id: 2,
-    nama: "Summer Beige Ribbed Crop Top",
-    kategori: "Tops",
+    nama: "Kaos Crop Rajut Ribbed Krem",
+    kategori: "Atasan",
     harga: "Rp 65.000",
-    ukuran: "Size S - M (LD 88 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran S - M (LD 88 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk2.jpg",
-    deskripsi: "Atasan crop top rajut ribbed warna beige netral yang sejuk dan elastis. Sangat pas dipadukan dengan celana denim atau rok."
+    deskripsi: "Atasan crop rajut ribbed warna krem netral yang sejuk dan elastis. Sangat pas dipadukan dengan celana denim atau rok."
   },
   {
     id: 3,
-    nama: "Ruffle Trim Satin Midi Skirt",
-    kategori: "Bottoms",
+    nama: "Rok Midi Satin Aksen Lipit",
+    kategori: "Bawahan",
     harga: "Rp 110.000",
-    ukuran: "Size M (LP 72 cm, P 78 cm)",
-    kondisi: "Excellent (9.0/10)",
+    ukuran: "Ukuran M (LP 72 cm, P 78 cm)",
+    kondisi: "Sangat Baik (9.0/10)",
     foto: "assets/images/produk3.jpg",
-    deskripsi: "Rok midi bahan silk satin lembut warna mauve pastel dengan aksen lipit flowy. Furing rapi dan tidak menerawang."
+    deskripsi: "Rok midi bahan satin sutra lembut warna ungu muda pastel dengan aksen lipit jatuh. Furing rapi dan tidak menerawang."
   },
   {
     id: 4,
-    nama: "Pastel Double Zip Oversized Hoodie",
-    kategori: "Outerwear",
+    nama: "Hoodie Oversized Resleting Ganda Pastel",
+    kategori: "Luaran",
     harga: "Rp 145.000",
-    ukuran: "Size L (Oversized, LD 118 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran L (Longgar, LD 118 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk4.jpg",
-    deskripsi: "Hoodie double zipper berbahan baby terry tebal dan lembut warna dusty lilac-blue. Model potongan santai ala street style Gen Z."
+    deskripsi: "Hoodie resleting ganda berbahan baby terry tebal dan lembut warna biru-lilac lembut. Model potongan santai ala gaya jalanan Gen Z."
   },
   {
     id: 5,
-    nama: "Quilted Cloud Shoulder Bag",
-    kategori: "Accessories",
+    nama: "Tas Bahu Awan Quilted",
+    kategori: "Aksesoris",
     harga: "Rp 85.000",
-    ukuran: "All Size (24 x 16 cm)",
-    kondisi: "Excellent (9.0/10)",
+    ukuran: "Semua Ukuran (24 x 16 cm)",
+    kondisi: "Sangat Baik (9.0/10)",
     foto: "assets/images/produk5.jpg",
-    deskripsi: "Tas bahu empuk bermotif puffy quilted warna soft lilac. Resleting mulus dan muat untuk smartphone, dompet kecil, serta makeup."
+    deskripsi: "Tas bahu empuk bermotif jahitan empuk warna lilac lembut. Resleting mulus dan muat untuk ponsel, dompet kecil, serta alat rias."
   },
   {
     id: 6,
-    nama: "Vintage Washed Baggy Cargo Denim",
-    kategori: "Bottoms",
+    nama: "Celana Denim Kargo Baggy Vintage",
+    kategori: "Bawahan",
     harga: "Rp 135.000",
-    ukuran: "Size 29 (LP 76 cm, P 102 cm)",
-    kondisi: "Very Good (8.5/10)",
+    ukuran: "Ukuran 29 (LP 76 cm, P 102 cm)",
+    kondisi: "Baik (8.5/10)",
     foto: "assets/images/produk6.jpg",
-    deskripsi: "Celana denim model baggy dengan saku cargo khas gaya Y2K. Katun denim tebal dan natural wash asli vintage."
+    deskripsi: "Celana denim model longgar dengan saku kargo khas gaya tahun 2000-an. Katun denim tebal dengan warna pudar alami asli vintage."
   },
   {
     id: 7,
-    nama: "Romantic Puff Sleeve Floral Blouse",
-    kategori: "Tops",
+    nama: "Blus Bunga Lengan Balon Romantis",
+    kategori: "Atasan",
     harga: "Rp 78.000",
-    ukuran: "Size S (LD 86 cm, P 52 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran S (LD 86 cm, P 52 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk7.jpg",
-    deskripsi: "Blouse lengan puff motif bunga kecil warna peach manis. Kerutan karet di pergelangan tangan memberi kesan anggun."
+    deskripsi: "Blus lengan balon motif bunga kecil warna persik manis. Kerutan karet di pergelangan tangan memberi kesan anggun."
   },
   {
     id: 8,
-    nama: "Retro Checkerboard Knit Cardigan",
-    kategori: "Outerwear",
+    nama: "Kardigan Rajut Kotak-Kotak Retro",
+    kategori: "Luaran",
     harga: "Rp 120.000",
-    ukuran: "Free Size (LD 105 cm, P 60 cm)",
-    kondisi: "Excellent (9.0/10)",
+    ukuran: "Satu Ukuran (LD 105 cm, P 60 cm)",
+    kondisi: "Sangat Baik (9.0/10)",
     foto: "assets/images/produk8.jpg",
-    deskripsi: "Cardigan rajut motif papan catur kuning pastel & krem. Kancing tortoiseshell estetik, bahan rajut tebal dan nyaman dipakai."
+    deskripsi: "Kardigan rajut motif papan catur kuning pastel & krem. Kancing motif tempurung estetik, bahan rajut tebal dan nyaman dipakai."
   },
   {
     id: 9,
-    nama: "Vintage Pearl Heart Pendant Necklace",
-    kategori: "Accessories",
+    nama: "Kalung Mutiara Liontin Hati Vintage",
+    kategori: "Aksesoris",
     harga: "Rp 45.000",
-    ukuran: "Panjang 42 cm (Adjustable)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Panjang 42 cm (Dapat Disesuaikan)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk9.jpg",
-    deskripsi: "Kalung mutiara air tawar imitasi vintage dengan liontin hati perak antik. Rantai extender anti-karat, memberikan sentuhan coquette aesthetic yang manis."
+    deskripsi: "Kalung mutiara air tawar imitasi vintage dengan liontin hati perak antik. Rantai sambungan anti-karat, memberikan sentuhan estetika feminin yang manis."
   },
   {
     id: 10,
-    nama: "Retro Y2K Tortoiseshell Sunglasses",
-    kategori: "Accessories",
+    nama: "Kacamata Hitam Retro Y2K",
+    kategori: "Aksesoris",
     harga: "Rp 55.000",
-    ukuran: "Frame Width 14 cm",
-    kondisi: "Excellent (9.0/10)",
+    ukuran: "Lebar Bingkai 14 cm",
+    kondisi: "Sangat Baik (9.0/10)",
     foto: "assets/images/produk10.jpg",
-    deskripsi: "Kacamata hitam vintage model oval dengan frame motif tortoiseshell khas era 90-an/Y2K. Lensa berpelindung UV400, engsel kokoh, dan tanpa goresan."
+    deskripsi: "Kacamata hitam vintage model oval dengan bingkai motif tempurung khas era 90-an/Y2K. Lensa berpelindung UV400, engsel kokoh, dan tanpa goresan."
   },
   {
     id: 11,
-    nama: "Vintage Cream Corduroy Wide-Leg Trousers",
-    kategori: "Bottoms",
+    nama: "Celana Corduroy Panjang Krem Vintage",
+    kategori: "Bawahan",
     harga: "Rp 115.000",
-    ukuran: "Size M (LP 74 cm, P 100 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran M (LP 74 cm, P 100 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk11.jpg",
-    deskripsi: "Celana panjang corduroy potongan wide-leg warna krem hangat dengan kancing tortoiseshell. Bahan tebal, lembut, dan nyaman untuk tampilan casual vintage."
+    deskripsi: "Celana panjang corduroy potongan lebar warna krem hangat dengan kancing motif tempurung. Bahan tebal, lembut, dan nyaman untuk tampilan kasual vintage."
   },
   {
     id: 12,
-    nama: "Pastel Lavender Lace Cami Top",
-    kategori: "Tops",
+    nama: "Kamisol Renda Lavender Pastel",
+    kategori: "Atasan",
     harga: "Rp 58.000",
-    ukuran: "Size S - M (LD 84-90 cm, P 46 cm)",
-    kondisi: "Like New (9.5/10)",
+    ukuran: "Ukuran S - M (LD 84-90 cm, P 46 cm)",
+    kondisi: "Seperti Baru (9.5/10)",
     foto: "assets/images/produk12.jpg",
-    deskripsi: "Atasan camisole tank top rajut ribbed warna soft lavender dengan aksen renda floral di bagian kerah V-neck. Desain manis dan feminin gaya coquette Y2K."
+    deskripsi: "Atasan kamisol tanpa lengan rajut ribbed warna lavender lembut dengan aksen renda bunga di bagian kerah V. Desain manis dan feminin gaya Y2K."
   }
 ];
 
@@ -227,7 +227,7 @@ document.addEventListener("DOMContentLoaded", function () {
         alertNotifikasi.innerHTML = `
           <div class="alert custom-alert alert-dismissible fade show mb-3" role="alert">
             <strong>Terima kasih, ${nama}!</strong> Pesan Anda telah berhasil dikirimkan.
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
           </div>
         `;
       }
