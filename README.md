@@ -1,6 +1,15 @@
 # Thriftopia — Website Katalog Busana Thrift & Preloved
 
-> **Laporan Praktikum Desain Web (Project UAS) — Kelompok Imut**
+> **Laporan Praktikum Desain Web (Project UAS) — Kelompok 6**
+
+### Anggota Kelompok 6
+
+| No | NIM | Nama |
+|----|-----|------|
+| 1 | 4525210054 | Nevilla Ghilar Apryanti |
+| 2 | 4525210055 | Nuristya Putri Agustina |
+| 3 | 4525210073 | Tazkia Putri Arsyad |
+| 4 | 4525210097 | Septia Fitri Rahmadhani |
 
 ---
 
